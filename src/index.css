@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  
+  --color-primary-50: #fff0f5;
+  --color-primary-100: #ffe4e1;
+  --color-primary-200: #ffd1dc;
+  --color-primary-300: #fbcfe8;
+  --color-primary-400: #f472b6;
+  --color-primary-500: #ec4899;
+  --color-primary-600: #db2777;
+}
+
+/* Custom gorgeous animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 15s linear infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+/* Custom background patterns for Vibrant Palette */
+.bg-cream-mesh {
+  background-color: #FFF0F5;
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(330,100%,96%,1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(45,100%,94%,1) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(320,100%,95%,1) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(190,100%,96%,1) 0px, transparent 50%);
+}
+
+.shadow-vibrant {
+  box-shadow: 12px 12px 0px #fbcfe8;
+}
+
+.shadow-vibrant-dark {
+  box-shadow: 12px 12px 0px #1e1b1d;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 4px solid #fce7f3;
+}
+
+.glass-panel-dark {
+  background: rgba(20, 16, 18, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 4px solid #2d1624;
+}
+
+/* Hide scrollbars for aesthetic look, while keeping standard behavior */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

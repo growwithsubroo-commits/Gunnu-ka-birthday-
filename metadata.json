@@ -1,0 +1,6 @@
+{
+  "name": "Gunnu's Birthday Celebration",
+  "description": "An elegant, interactive birthday celebration app for Gunnu from Gunu, featuring a beautiful aesthetic, 3D memory cards, a virtual music player, and a secure admin panel for custom photos and videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
